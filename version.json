@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl":  "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-    "versionCode":  16,
-    "versionName":  "2.9",
-    "notes":  "Fixed Android 15 status bar \u0026 gesture nav overlap across the entire app, removed background grid on Roof Diagram editor (pure plain white), and refined the bottom liquid-glass tool \u0026 stamp dock with S/M/L stamp sizing."
+    "versionCode":  17,
+    "versionName":  "2.10",
+    "notes":  "Locked the Roof Diagram editor canvas and edge-snapper to the exact Scope Sheet diagram aspect ratio (1308x1486) so stamps, gutter highlights, and labels align 1-to-1 pixel-for-pixel."
 }
