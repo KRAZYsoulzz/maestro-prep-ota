@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/ClaimPrep.apk",
-    "versionCode": 27,
-    "versionName": "2.20",
-    "notes": "Upgraded live top scrape toasts to show exact item names, dimensions, counts, and linear feet (e.g. 'Front: Garage Door (16x7, Steel)' instead of generic 'Exterior damage'); added reverse-scraping so deleting Window/Door/Garage Door, Property Items, Slope Roof Accessories, or Gutters/Downspouts/Fascia automatically removes them from your Scope Sheets."
+    "versionCode": 28,
+    "versionName": "2.21",
+    "notes": "Major mobile layout & scroll overhaul: moved OTA refresh to the top header so nothing blocks bottom controls; compacted Presets so all cards & buttons fit cleanly without horizontal clipping or scrolling; redesigned Scope Sheet top card so Edit Diagram & Export PNG are visible immediately; added 1-tap [Quick | Specs | Acc | Storm | All] section switcher; fixed Shingle Year / Claim Row button clipping and preserved scroll position on every tap."
 }
