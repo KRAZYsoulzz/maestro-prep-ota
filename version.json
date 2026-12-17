@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl":  "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-    "versionCode":  15,
-    "versionName":  "2.8",
-    "notes":  "Maps non-standard roofing types (Metal, Tile, Wood Shake, Slate, Flat, etc.) into the Other line under Shingle Type while keeping Felt type there for Laminate and 3-Tab roofs."
+    "versionCode":  16,
+    "versionName":  "2.9",
+    "notes":  "Fixed Android 15 status bar \u0026 gesture nav overlap across the entire app, removed background grid on Roof Diagram editor (pure plain white), and refined the bottom liquid-glass tool \u0026 stamp dock with S/M/L stamp sizing."
 }
