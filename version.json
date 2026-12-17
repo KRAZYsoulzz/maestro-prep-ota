@@ -1,6 +1,6 @@
-{
-  "versionCode": 9,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-  "notes": "Seeker Companion-style 4-Quadrant Exterior Damaged-Items Scope Sheet (damaged items only) + full video audit scraper upgrades (Layers, Drip Edge Eave/Rake/Nailed Thru/Painted, Valleys, Aerial Measurements, Slope Roof Damaged, and live scraping while macros run)."
+﻿{
+    "apkUrl":  "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
+    "versionCode":  10,
+    "versionName":  "2.3",
+    "notes":  "Paused scraping during prep macros; live scraping locked to real Damage Assessment (Hail/Wind), Exterior Item Photo -\u003e Window/Accessory/Property Item counts \u0026 LF/SF, and Gutter/Downspout None/Some/All damage."
 }
