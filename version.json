@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-  "notes": "Calm static bubble when idle, wiggly magic aura only while running, plus text-fallback matching for Ladder Assist."
+  "notes": "Instant GitHub Releases OTA, calm static idle bubble, wiggly magic aura while running, and Ladder Assist fixes."
 }
