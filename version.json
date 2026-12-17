@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl":  "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-    "versionCode":  10,
-    "versionName":  "2.3",
-    "notes":  "Paused scraping during prep macros; live scraping locked to real Damage Assessment (Hail/Wind), Exterior Item Photo -\u003e Window/Accessory/Property Item counts \u0026 LF/SF, and Gutter/Downspout None/Some/All damage."
+    "versionCode":  11,
+    "versionName":  "2.4",
+    "notes":  "Ported Taylor Dec 17 SeekForm breakthroughs: green-pixel toggle detection (excluding our floating bubble), picker modal guard, carrier \u0027-\u0027 rule, gutters-on-all-eaves auto-note, compass auto-rotation, per-accessory Field Painted (P), variable-width notes, MULTIPLY highlighter layering, and unified Forest \u0026 Gold overlay."
 }
