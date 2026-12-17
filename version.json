@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2.0",
+  "versionCode": 8,
+  "versionName": "2.1",
   "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-  "notes": "MaestroPrep v2.0: Integrated Scope Sheet (Gage layout, Y/N circles, Orange/Yellow damage highlights), live Maestro Capture scraper, interactive Roof Diagram editor with edge-snapping, editable Inspector Profile, and Gallery export."
+  "notes": "Clean blank Scope Sheet defaults (zero pre-filled handwriting or checkmarks) + Clear Sheet button."
 }
