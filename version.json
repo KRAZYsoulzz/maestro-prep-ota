@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/ClaimPrep.apk",
-    "versionCode": 28,
-    "versionName": "2.21",
-    "notes": "Major mobile layout & scroll overhaul: moved OTA refresh to the top header so nothing blocks bottom controls; compacted Presets so all cards & buttons fit cleanly without horizontal clipping or scrolling; redesigned Scope Sheet top card so Edit Diagram & Export PNG are visible immediately; added 1-tap [Quick | Specs | Acc | Storm | All] section switcher; fixed Shingle Year / Claim Row button clipping and preserved scroll position on every tap."
+    "versionCode": 29,
+    "versionName": "2.22",
+    "notes": "Reverted v2.21 layout changes cleanly back to the v2.20 UI while keeping all live scrape toasts, reverse-scraping deletions, and macro improvements."
 }
