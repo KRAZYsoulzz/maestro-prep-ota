@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl":  "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-    "versionCode":  13,
-    "versionName":  "2.6",
-    "notes":  "Aggregates roof accessories across all 4 slopes (Front + Right + Back + Left), adds Fascia size/LF/damage scraping, and auto-sets Collateral Damage Y/N."
+    "versionCode":  14,
+    "versionName":  "2.7",
+    "notes":  "Added Pitch Gauge and Eave Overhang photo dropdown scraping plus Valley Metal Yes/No \u0026 W-Style/Smooth detection."
 }
