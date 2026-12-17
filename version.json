@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl":  "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-    "versionCode":  12,
-    "versionName":  "2.5",
-    "notes":  "Fixed Unicode breadcrumb separator (› vs \u003e) across Maestro Capture, Front elevation faces colon parsing, Eave Overhang on Ladder, and Nailed Through Gutters detection when Eaves scrolls off screen."
+    "versionCode":  13,
+    "versionName":  "2.6",
+    "notes":  "Aggregates roof accessories across all 4 slopes (Front + Right + Back + Left), adds Fascia size/LF/damage scraping, and auto-sets Collateral Damage Y/N."
 }
