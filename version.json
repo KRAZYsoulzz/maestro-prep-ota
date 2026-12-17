@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-  "notes": "Liquid glass Forest & Gold UI, 4-column app picker, armed Start bubble, AI Tweak Chat, and built-in OTA updates."
+  "notes": "MagicBubbleView: animated wiggly liquid-aura floating overlay with orbiting stardust and step progress bar."
 }
