@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/ClaimPrep.apk",
-    "versionCode": 20,
-    "versionName": "2.13",
-    "notes": "Cleaned up the Claim Info header next to Hail & Wind (stacked bold Address, Claim #, and Insurance Carrier with zero awkward gap); added bulletproof claim isolation: synchronous disk saves, auto-shield when backing out of a claim, auto-lock on Export, and a 1-tap Lock/Unlock button."
+    "versionCode": 21,
+    "versionName": "2.14",
+    "notes": "Fixed Eave Overhang falsely grabbing the bottom nav Review badge (69\"); fixed Solar Powered toggle falsely counting as Solar Panels; normalized stored Claim # prefixes so rescanning an existing claim always merges cleanly without creating a blank sheet."
 }
