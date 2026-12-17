@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/ClaimPrep.apk",
-    "versionCode": 22,
-    "versionName": "2.15",
-    "notes": "Smart idempotent macro runner: automatically detects linked dropdown groups (Open + Select + Confirm) and skips the whole group when already set (e.g. Label=House, Window Type, Gutters, Felt, Shingle Type); skips already-filled text fields, already-all-4 Hip & Ridge runs, and Data Collection steps when restarting inside House."
+    "versionCode": 23,
+    "versionName": "2.16",
+    "notes": "Added smooth 2-finger pinch-to-zoom (up to 5x) and pan in the Roof Diagram editor with a 1-tap zoom reset badge, plus zoom-proportional emblem/stamp sizing so stamps placed while zoomed in scale down naturally when you zoom back out."
 }
