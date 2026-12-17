@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-  "notes": "MagicBubbleView: animated wiggly liquid-aura floating overlay with orbiting stardust and step progress bar."
+  "notes": "Calm static bubble when idle, wiggly magic aura only while running, plus text-fallback matching for Ladder Assist."
 }
