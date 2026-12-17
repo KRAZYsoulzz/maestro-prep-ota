@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/ClaimPrep.apk",
-    "versionCode": 25,
-    "versionName": "2.18",
-    "notes": "Fixed scraper silently stopping after Export auto-locked claims (removed auto-lock on export and unlocked stale auto-locked sheets); fixed re-entering Data Collection after backing out to Jobs; replaced the CP bubble with a thin top-of-screen scrape status & live change toast pill while scraping inside Maestro Capture (and hides completely outside Maestro Capture)."
+    "versionCode": 27,
+    "versionName": "2.20",
+    "notes": "Upgraded live top scrape toasts to show exact item names, dimensions, counts, and linear feet (e.g. 'Front: Garage Door (16x7, Steel)' instead of generic 'Exterior damage'); added reverse-scraping so deleting Window/Door/Garage Door, Property Items, Slope Roof Accessories, or Gutters/Downspouts/Fascia automatically removes them from your Scope Sheets."
 }
