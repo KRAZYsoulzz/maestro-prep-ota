@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/ClaimPrep.apk",
-    "versionCode": 21,
-    "versionName": "2.14",
-    "notes": "Fixed Eave Overhang falsely grabbing the bottom nav Review badge (69\"); fixed Solar Powered toggle falsely counting as Solar Panels; normalized stored Claim # prefixes so rescanning an existing claim always merges cleanly without creating a blank sheet."
+    "versionCode": 22,
+    "versionName": "2.15",
+    "notes": "Smart idempotent macro runner: automatically detects linked dropdown groups (Open + Select + Confirm) and skips the whole group when already set (e.g. Label=House, Window Type, Gutters, Felt, Shingle Type); skips already-filled text fields, already-all-4 Hip & Ridge runs, and Data Collection steps when restarting inside House."
 }
