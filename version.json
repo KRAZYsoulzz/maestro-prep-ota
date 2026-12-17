@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.1",
+  "versionCode": 9,
+  "versionName": "2.2",
   "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-  "notes": "Clean blank Scope Sheet defaults (zero pre-filled handwriting or checkmarks) + Clear Sheet button."
+  "notes": "Seeker Companion-style 4-Quadrant Exterior Damaged-Items Scope Sheet (damaged items only) + full video audit scraper upgrades (Layers, Drip Edge Eave/Rake/Nailed Thru/Painted, Valleys, Aerial Measurements, Slope Roof Damaged, and live scraping while macros run)."
 }
