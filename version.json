@@ -1,6 +1,6 @@
 ﻿{
-    "apkUrl":  "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/MaestroPrep.apk",
-    "versionCode":  17,
-    "versionName":  "2.10",
-    "notes":  "Locked the Roof Diagram editor canvas and edge-snapper to the exact Scope Sheet diagram aspect ratio (1308x1486) so stamps, gutter highlights, and labels align 1-to-1 pixel-for-pixel."
+    "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/ClaimPrep.apk",
+    "versionCode": 18,
+    "versionName": "2.11",
+    "notes": "Rebranded to ClaimPrep; fixed single-layer count, X/12 pitch format, roof accessories & damaged downspout LF scraping; added clickable Storm Direction compass & 1/4-inch Max Hail wheel; upgraded AI Tweak Chat to back-and-forth messaging; fixed keyboard overlap and in-app Back button navigation."
 }
