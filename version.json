@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/ClaimPrep.apk",
-    "versionCode": 19,
-    "versionName": "2.12",
-    "notes": "Aligned every scope sheet circle via exact text metrics; boosted yellow/orange highlight vibrancy + added yellow highlights on all selections & orange/pink Hail/Wind cells; fixed Address, Claim #/Carrier prefixes, Eave Overhang, HVAC/Ridge Vent qty/LF & Downspout total damaged LF; upgraded eave edge snapping; added auto-generated stamp Legend, drag-to-size Chimney/Skylight/Solar/Box stamps, and Undo/Redo arrows."
+    "versionCode": 20,
+    "versionName": "2.13",
+    "notes": "Cleaned up the Claim Info header next to Hail & Wind (stacked bold Address, Claim #, and Insurance Carrier with zero awkward gap); added bulletproof claim isolation: synchronous disk saves, auto-shield when backing out of a claim, auto-lock on Export, and a 1-tap Lock/Unlock button."
 }
