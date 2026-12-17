@@ -1,6 +1,6 @@
 ﻿{
     "apkUrl": "https://github.com/KRAZYsoulzz/maestro-prep-ota/releases/latest/download/ClaimPrep.apk",
-    "versionCode": 24,
-    "versionName": "2.17",
-    "notes": "Floating CP bubble now automatically hides whenever you're outside Maestro Capture (and pops right back when you return), plus added a sleek, non-blocking top-of-screen toast pill whenever new data is scraped onto your Scope Sheet."
+    "versionCode": 25,
+    "versionName": "2.18",
+    "notes": "Fixed scraper silently stopping after Export auto-locked claims (removed auto-lock on export and unlocked stale auto-locked sheets); fixed re-entering Data Collection after backing out to Jobs; replaced the CP bubble with a thin top-of-screen scrape status & live change toast pill while scraping inside Maestro Capture (and hides completely outside Maestro Capture)."
 }
